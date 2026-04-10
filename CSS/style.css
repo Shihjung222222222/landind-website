@@ -1,0 +1,137 @@
+/* Reset */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  display: flex;
+  background: #f5f6fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 80px;
+  height: 100vh;
+  background: linear-gradient(180deg, #2b2e4a, #1e1f2f);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0;
+}
+
+.logo {
+  width: 40px;
+}
+
+.avatar {
+  width: 45px;
+  border-radius: 50%;
+}
+
+/* Sidebar menu */
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar li {
+  margin: 25px 0;
+}
+
+.sidebar a {
+  text-decoration: none;
+  font-size: 22px;
+  color: white;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  transform: scale(1.2);
+}
+
+/* Content */
+.content {
+  flex: 1;
+  padding: 50px;
+}
+
+/* Hero */
+.hero {
+  margin-bottom: 30px;
+}
+
+.hero h1 {
+  font-size: 36px;
+}
+
+.hero p {
+  font-size: 16px;
+  color: #777;
+}
+
+/* Button */
+.btn {
+  display: inline-block;
+  background: #6c63ff;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #574fd6;
+}
+
+/* Cards */
+.container {
+  margin-top: 40px;
+}
+
+.cards {
+  display: flex;
+  gap: 25px;
+  margin-top: 20px;
+  flex-wrap: wrap; /* ⭐ 新增 */
+}
+
+/* Card */
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 230px;
+  text-decoration: none;
+  color: black;
+  transition: 0.3s;
+  display: block; /* ⭐ 加這個 */
+}
+
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover; /* ⭐ 關鍵 */
+  border-radius: 10px;
+}
+
+.card h3 {
+  margin: 10px 0 5px;
+}
+
+.card p {
+  color: #555;
+  font-size: 14px;
+}
+
+/* Hover effect */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+footer {
+  margin-top: 60px;
+  text-align: center;
+  color: gray;
+}
